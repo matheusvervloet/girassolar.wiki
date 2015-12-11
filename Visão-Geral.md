@@ -40,3 +40,10 @@ Mais informações [Painel Solar](https://github.com/matheusvervloet/girassolar/
 Stepper Motor(Motor de passo) de 4 bobinas do Laboratório 1 do Departamento de Computação.  
 Possui 5 fios, 4 para bobinas e 1 comum.  
 Mais informações [Stepper Motor](https://github.com/matheusvervloet/girassolar/wiki/Stepper-Motor).
+
+###ULN2003A
+![ULN2003A](http://i.imgur.com/36mWvAl.jpg)  
+CI para interface com Stepper Motor do Laboratório 1 do Departamento de Computação.  
+Mais informações [Stepper Motor](https://github.com/matheusvervloet/girassolar/wiki/Stepper-Motor).  
+#####Pinout
+![Pinout](https://upload.wikimedia.org/wikipedia/commons/b/b0/The_ULN2003_pinout.jpg)  
