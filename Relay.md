@@ -1,1 +1,0 @@
-Página básica do relay.
