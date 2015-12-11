@@ -4,7 +4,7 @@ A plataforma freeboard nos permite monitorar sistemas IoT em tempo real, utiliza
 
 Para utilizar o freeboard, baixamos o esqueleto estático disponível gratuitamente no site da plataforma, e o configuramos para nosso sistema. No sistema, esse esqueleto fica salvo em uma pasta '/static', onde também se encontra a configuração da interface (gira_dash.json), que é carregado automáticamente quando acessamos a página. Não disponibilizamos a '/static' em nosso github por questões de licensa, mas ela não foi modificada em nosso projeto e pode ser baixada no site indicado anteriormente.
 
-Para acessar a página, conectamos o Intel Edison à rede local, e acessamos a página pelo IP assignado à placa pelo DHCP.
+Para acessar a página, conectamos o Intel Edison à rede local, e acessamos a página pelo IP designado à placa pelo DHCP.
 `http://200.18.97.122/static/index.html#source=gira_dash.json`
 
 Ao acessar a página, podemos consultar os dados do sistema, como mostrado abaixo:
