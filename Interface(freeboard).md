@@ -1,0 +1,1 @@
+Página básica da interface do freeboard.
